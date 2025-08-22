@@ -1,1 +1,1 @@
-# Diabet_Dataset
+In this project, the Insulin and SkinThickness columns were removed from the diabetes dataset due to a high number of NaN (0) values. Various algorithms were compared on this reduced dataset, and the process was then repeated by filling the NaN (0) values with the median.
